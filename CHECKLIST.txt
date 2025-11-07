@@ -1,0 +1,19 @@
+[x] Entrada via CLI
+[x] Entrada via interface web
+[x] Validação do arquivo .eml
+[x] Extração de cabeçalhos brutos
+[x] Extração de From/To/Subject/Date/Received/Authentication-Results
+[x] text/plain + text/html (HTML salvo)
+[x] Extração de URLs e domínios (punycode)
+[x] Extração de anexos + metadados
+[x] MD5/SHA1/SHA256
+[x] Heurísticas (urgência, disparidade, SPF/DKIM/DMARC)
+[x] Pasta de saída por amostra
+[x] headers.txt, body.txt, email.html, anexo_*.meta.json
+[x] Log de auditoria
+[x] relatorio.json
+[x] Exportação IoCs (opcional)
+[x] Somente leitura do .eml
+[x] README com instruções
+[x] requirements.txt e Dockerfile
+[x] Código modular e testes
